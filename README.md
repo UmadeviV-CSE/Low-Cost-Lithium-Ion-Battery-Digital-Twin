@@ -42,8 +42,8 @@ The following experimental datasets contain battery discharge measurements recor
 
 | Sl. No. | Load Resistance | Experimental Data | Format |
 |:---:|:---:|---|:---:|
-| 1 | 10.1 Ω | [Battery Discharge Experiment – 10.1 Ω](Experimental_Data/Battery_Discharge_Experiment_10_1_Ohm_Resistance.pdf) | PDF |
-| 2 | 15.6 Ω | [Battery Discharge Experiment – 15.6 Ω](Experimental_Data/Battery_Discharge_Experiment_15_6_Ohm_Resistance.pdf) | PDF |
+| 1 | 10.1 Ω | [Battery Discharge Experiment – 10.1 Ω](Experiment_Data/Battery_Discharge_Experiment_10_1_Ohm_Resistance.pdf) | PDF |
+| 2 | 15.6 Ω | [Battery Discharge Experiment – 15.6 Ω](Experiment_Data/Battery_Discharge_Experiment_15_6_Ohm_Resistance.pdf) | PDF |
 
 ### Dataset Description
 
