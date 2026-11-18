@@ -35,3 +35,19 @@
 - **Dataset Name:** LiBT-Exp
 - **Domain:** Lithium-Ion Battery Digital Twin
 - **Focus:** Experimental Dataset and Low-Cost Battery Testing Platform
+
+## Experimental Battery Discharge Data
+
+The following experimental datasets contain battery discharge measurements recorded under two different load resistance conditions using a Battery Analyzer.
+
+| Sl. No. | Load Resistance | Experimental Data | Format |
+|:---:|:---:|---|:---:|
+| 1 | 10.1 Ω | [Battery Discharge Experiment – 10.1 Ω](Experimental_Data/Battery_Discharge_Experiment_10_1_Ohm_Resistance.pdf) | PDF |
+| 2 | 15.6 Ω | [Battery Discharge Experiment – 15.6 Ω](Experimental_Data/Battery_Discharge_Experiment_15_6_Ohm_Resistance.pdf) | PDF |
+
+### Dataset Description
+
+- **10.1 Ω:** Battery discharge measurements under a 10.1-ohm load resistance.
+- **15.6 Ω:** Battery discharge measurements under a 15.6-ohm load resistance.
+
+Both experimental records are provided for comparative analysis of battery discharge characteristics under different load conditions.
