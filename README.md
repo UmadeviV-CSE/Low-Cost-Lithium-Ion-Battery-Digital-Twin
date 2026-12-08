@@ -55,7 +55,7 @@ Both experimental records are provided for comparative analysis of battery disch
 
 ## Experimental Data Collection and Documentation
 
-The LiBT-Exp dataset was collected through 28 lithium-ion battery discharge experiments conducted between 27 August and 16 October 2026. Three battery cells (BC_01, BC_02 and BC_03) were evaluated under nominal load resistances of 10.1 Ω and 15.6 Ω. Experimental records and associated photographs were organized by experiment identifier to support data provenance and traceability.
+The LiBT-Exp dataset was collected through 28 lithium-ion battery discharge experiments conducted between 27 August and 16 October 2026. Three battery cells (BC_01, BC_02 and BC_03) were evaluated under nominal load resistances of 10.1 Ω and 15.6 Ω. Experimental records and associated photographs were organized by experiment ID.
 
 
 ### Representative Experimental Dataset (Excel)
