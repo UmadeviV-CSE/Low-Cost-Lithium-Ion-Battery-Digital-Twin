@@ -67,7 +67,7 @@ of the measurements collected during battery discharge.
 
 | Dataset | Description | Format |
 |---|---|:---:|
-| [Sample Experimental Dataset](Experiment_Data/Exp_1_Excel_DataLog_27_8_2026_10_30am.xlsx) | Representative battery discharge measurements | XLSX |
+| [Sample Experimental Dataset](Experiment_Data/Exp_1_Excel_DataLog_27_8_2026_10_30am.pdf) | Representative battery discharge measurements | PDF |
 
 The experimental dataset included the following measurement
 categories:
