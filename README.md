@@ -137,15 +137,15 @@ The dates and times below were transcribed from the laboratory logbook. Image pr
 
 | Experiment ID | Cell ID | Date (DD-MM-YYYY) | Recorded time | Geotagged photograph |
 |---|---|---|---|---|
-| EXP_01 | BC_01 | 27-08-2026 | 10:35 AM | <a href="Experiment/EXP_01.jpeg"><img src="Experiment/EXP_01.jpeg" width="220" alt="EXP_01 experimental photograph"></a> |
-| EXP_02 | BC_01 | 28-08-2026 | 01:04 PM | <a href="Experiment/EXP_02.jpeg"><img src="Experiment/EXP_02.jpeg" width="220" alt="EXP_02 experimental photograph"></a> |
-| EXP_03 | BC_01 | 29-08-2026 | 10:51 AM | <a href="Experiment/EXP_03.jpeg"><img src="Experiment/EXP_03.jpeg" width="220" alt="EXP_03 experimental photograph"></a> |
-| EXP_04 | BC_01 | 31-08-2026 | 10:55 AM | <a href="Experiment/EXP_04.jpeg"><img src="Experiment/EXP_04.jpeg" width="220" alt="EXP_04 experimental photograph"></a> |
-| EXP_05 | BC_01 | 24-09-2026 | 10:47 AM | <a href="Experiment/EXP_05.jpeg"><img src="Experiment/EXP_05.jpeg" width="220" alt="EXP_05 experimental photograph"></a> |
-| EXP_06 | BC_01 | 30-09-2026 | 10:45 AM | <a href="Experiment/EXP_06.jpeg"><img src="Experiment/EXP_06.jpeg" width="220" alt="EXP_06 experimental photograph"></a> |
-| EXP_07 | BC_01 | 03-10-2026 | 12:20 PM | <a href="Experiment/EXP_07.jpeg"><img src="Experiment/EXP_07.jpeg" width="220" alt="EXP_07 experimental photograph"></a> |
-| EXP_08 | BC_01 | 05-10-2026 | 09:48 AM | <a href="Experiment/EXP_08.jpeg"><img src="Experiment/EXP_08.jpeg" width="220" alt="EXP_08 experimental photograph"></a> |
-| EXP_09 | BC_02 | 29-08-2026 | 02:45 PM | <a href="Experiment/EXP_09.jpeg"><img src="Experiment/EXP_09.jpeg" width="220" alt="EXP_09 experimental photograph"></a> |
+| EXP_1 | BC_01 | 27-08-2026 | 10:35 AM | <a href="Experiment/EXP_1.jpeg"><img src="Experiment/EXP_1.jpeg" width="220" alt="EXP_1 experimental photograph"></a> |
+| EXP_2 | BC_01 | 28-08-2026 | 01:04 PM | <a href="Experiment/EXP_2.jpeg"><img src="Experiment/EXP_2.jpeg" width="220" alt="EXP_2 experimental photograph"></a> |
+| EXP_3 | BC_01 | 29-08-2026 | 10:51 AM | <a href="Experiment/EXP_3.jpeg"><img src="Experiment/EXP_3.jpeg" width="220" alt="EXP_3 experimental photograph"></a> |
+| EXP_4 | BC_01 | 31-08-2026 | 10:55 AM | <a href="Experiment/EXP_4.jpeg"><img src="Experiment/EXP_4.jpeg" width="220" alt="EXP_4 experimental photograph"></a> |
+| EXP_5 | BC_01 | 24-09-2026 | 10:47 AM | <a href="Experiment/EXP_5.jpeg"><img src="Experiment/EXP_5.jpeg" width="220" alt="EXP_5 experimental photograph"></a> |
+| EXP_6 | BC_01 | 30-09-2026 | 10:45 AM | <a href="Experiment/EXP_6.jpeg"><img src="Experiment/EXP_6.jpeg" width="220" alt="EXP_6 experimental photograph"></a> |
+| EXP_7 | BC_01 | 03-10-2026 | 12:20 PM | <a href="Experiment/EXP_7.jpeg"><img src="Experiment/EXP_7.jpeg" width="220" alt="EXP_7 experimental photograph"></a> |
+| EXP_8 | BC_01 | 05-10-2026 | 09:48 AM | <a href="Experiment/EXP_8.jpeg"><img src="Experiment/EXP_8.jpeg" width="220" alt="EXP_8 experimental photograph"></a> |
+| EXP_9 | BC_02 | 29-08-2026 | 02:45 PM | <a href="Experiment/EXP_9.jpeg"><img src="Experiment/EXP_9.jpeg" width="220" alt="EXP_9 experimental photograph"></a> |
 | EXP_10 | BC_02 | 02-09-2026 | 10:10 AM | <a href="Experiment/EXP_10.jpeg"><img src="Experiment/EXP_10.jpeg" width="220" alt="EXP_10 experimental photograph"></a> |
 | EXP_11 | BC_02 | 03-10-2026 | 02:53 PM | <a href="Experiment/EXP_11.jpeg"><img src="Experiment/EXP_11.jpeg" width="220" alt="EXP_11 experimental photograph"></a> |
 | EXP_12 | BC_02 | 05-10-2026 | 01:40 PM | <a href="Experiment/EXP_12.jpeg"><img src="Experiment/EXP_12.jpeg" width="220" alt="EXP_12 experimental photograph"></a> |
@@ -201,7 +201,7 @@ Digital_Twin_Exp/
     DIgital_Twin_Live_Monitoring_Pic_2.jpeg
 
 Experiment/
-    EXP_01.jpeg
+    EXP_1.jpeg
     ...
     EXP_28.jpeg
 ```
