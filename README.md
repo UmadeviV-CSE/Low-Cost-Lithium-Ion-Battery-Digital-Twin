@@ -171,21 +171,6 @@ The dates and times below were transcribed from the laboratory logbook. Image pr
 | EXP_27 | BC_03 | 08-10-2026 | 01:20 PM | <a href="Experiment/EXP_27.jpeg"><img src="Experiment/EXP_27.jpeg" width="220" alt="EXP_27 experimental photograph"></a> |
 | EXP_28 | BC_03 | 09-10-2026 | 09:45 AM | <a href="Experiment/EXP_28.jpeg"><img src="Experiment/EXP_28.jpeg" width="220" alt="EXP_28 experimental photograph"></a> |
 
-### Representative experimental data acquisition sheets
-
-Individual experimental sheets documented battery specifications, discharge conditions, instrumentation, manual voltage measurements and infrared thermal observations. Representative sheets for the two load conditions are presented below.
-
-| Load resistance | Original measurement records |
-|---|---|
-| 10.1 Ω | [Complete PDF](MultiMeter_Data_Sheet_Manual/Battery_Discharge_Experiment_10_1_Ohm_Resistance.pdf) |
-| 15.6 Ω | [Complete PDF](MultiMeter_Data_Sheet_Manual/Battery_Discharge_Experiment_15_6_Ohm_Resistance.pdf) |
-
-### Data provenance and traceability
-
-The experiment identifiers linked the laboratory records, raw acquisition files, experiment registry and processed dataset. The photographs and manual measurement sheets provided supplementary documentation of the acquisition procedure. The dataset partitions were defined by cell identifier as shown above.
-
-### Repository structure
-
 ### Repository structure
 
 ```text
