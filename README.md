@@ -15,11 +15,10 @@
 
 2. **Sudheer Ramaiah**  
    Technical Consultant,  
-   Dopo Infosystems Private Limited, Bangalore, India.
+   Dopo Infosystems Pvt Ltd., #55, 1st floor, 1st block, 2nd cross, Bhavani Layout,  Banagirinagara, BSK 3rd Stage, Bengaluru - 560085
 
 3. **Anil Hebri**  
-   Senior Developer,  
-   Philips, Bangalore, India.
+   Senior Specialist, QualityAI, H2, Mountain Ash, Manyata Embassy Business Park, Outer Ring Road, Nagavara, Bengaluru, Karnataka 560045
 
 4. **Mohammed Sulaiman I**  
    M.Tech Student, Department of Computer Science and Engineering,  
