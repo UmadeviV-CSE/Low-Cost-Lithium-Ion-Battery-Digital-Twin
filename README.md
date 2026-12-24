@@ -20,11 +20,11 @@
 3. **Anil Hebri**  
    Senior Specialist, QualityAI, H2, Mountain Ash, Manyata Embassy Business Park, Outer Ring Road, Nagavara, Bengaluru, Karnataka 560045
 
-4. **Mohammed Sulaiman I**  
+4. **Mohammed Sulaiman I.**  
    M.Tech Student, Department of Computer Science and Engineering,  
    B.M.S. College of Engineering, Bengaluru – 560019, Karnataka, India.
 
-5. **Impana R**  
+5. **Impana R.**  
    M.Tech Student, Department of Computer Science and Engineering,  
    B.M.S. College of Engineering, Bengaluru – 560019, Karnataka, India.
 
